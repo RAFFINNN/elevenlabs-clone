@@ -1,0 +1,38 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main{
+  display: flex;
+  height: 100vh;
+}
+
+.hero{
+  flex: 1;
+  background-color: rgb(35, 33, 33);
+  color: white;
+}
+
+.contact{
+  flex: 1;
+  background-color: rgb(239, 239, 239);
+  color: rgb(111, 38, 38);
+}
+
+
+
+.Stars {
+  --percent: calc(var(--rating) / 5 * 100%);
+  display: inline-block;
+  font-size: 20px;
+  /* font-family: Times; */
+  line-height: 1;
+}
+.Stars::before {
+  content: '★★★★★';
+  letter-spacing: 1px;
+}
+
