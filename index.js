@@ -23,6 +23,19 @@ let result = arr.filter((arr) => {
     return arr % 2 == 0;
 });
 
-console.log(result);
+// console.log(result);
+
+let arr1 = [
+  { name: "Rana", age: 23 },
+  { name: "Aman", age: 16 },
+  { name: "Neha", age: 19 }
+];
+
+let solution = (arr1) => {
+    return arr1.filter(user => user.age > 18)
+}
+
+console.log(solution(arr1));
+
 
 
